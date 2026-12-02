@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Workshop Registration | Experiment 10</title>
+</head>
+<body>
+
+    <!-- Skip to Content Link for Keyboard Users -->
+    <nav aria-label="Skip Links">
+        <a href="#main-content">Skip to main content</a>
+    </nav>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Campus Tech Workshop Registration</h1>
+        <p>Inclusive technical training sessions hosted by Chitkara University</p>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+
+        <!-- Information Section with Image and Alt Text -->
+        <section id="workshop-info">
+            <h2>Upcoming Coding Workshop</h2>
+            <p>Join our interactive session on modern web accessibility and inclusive design principles. All students are welcome to participate and enhance their web development skills.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHdkdo-iTxP5Nf9odcRQsaMfQOf_VUiaQF1L8PP-lR3OAWJQug9oVSaP4&s=10" alt="Students collaborating around a laptop during an inclusive coding workshop" width="400" height="400">
+        </section>
+
+        <hr>
+
+        <!-- Accessible Form using Fieldsets and Legends -->
+        <section id="registration-form">
+            <h2>Workshop Registration Form</h2>
+            <form action="#" method="POST">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="fullname">Full Name:</label><br>
+                        <input type="text" id="fullname" name="fullname" required aria-required="true">
+                    </p>
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Accessibility & Support Requirements</legend>
+                    <p>
+                        <label for="support-needs">Specify any assistive technology or support needed:</label><br>
+                        <textarea id="support-needs" name="support-needs" rows="3" aria-describedby="support-hint"></textarea>
+                        <br><small id="support-hint">E.g., screen reader compatibility, high contrast mode, or sign language interpreter support.</small>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Register for Workshop</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Chitkara University. All rights reserved. Committed to digital accessibility standards.</p>
+    </footer>
+
+</body>
+</html>
