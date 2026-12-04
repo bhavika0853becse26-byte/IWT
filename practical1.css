@@ -1,0 +1,19 @@
+
+/* CSS Practical 1 */
+
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: darkblue;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 30px;
+    margin: 20px;
+}
+
+/* Text selection styling */
+::selection {
+    background-color: navy;
+    color: white;
+}
