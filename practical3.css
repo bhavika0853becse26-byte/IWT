@@ -1,0 +1,23 @@
+
+/* CSS Practical 3: Paragraph and Line Break Tags */
+
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    padding: 20px;
+    color: darkblue;
+}
+
+p {
+    color: darkgreen;
+    font-size: 20px;
+    background-color: lightblue;
+    padding: 12px;
+    border-left: 5px solid blue;
+    border-radius: 5px;
+}
+
+br {
+    line-height: 2;
+}
