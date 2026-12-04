@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lists</title>
+    <link rel="stylesheet" href="practical5.css">
+</head>
+<body>
+    <h2>Ordered List</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <h2>Unordered List</h2>
+    <ul>
+        <li>Computer</li>
+        <li>Keyboard</li>
+        <li>Mouse</li>
+    </ul>
+</body>
+</html>
