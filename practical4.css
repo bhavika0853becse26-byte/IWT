@@ -1,0 +1,39 @@
+
+/* CSS Practical 4: Text Formatting */
+
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    text-align: center;
+    font-size: 22px;
+    line-height: 2;
+}
+
+b {
+    color: red;
+}
+
+i {
+    color: blue;
+}
+
+u {
+    color: green;
+    text-decoration-color: green;
+}
+
+s {
+    color: gray;
+}
+
+strong {
+    color: purple;
+    font-weight: bold;
+}
+
+mark {
+    background-color: yellow;
+    color: darkred;
+    padding: 4px;
+}
